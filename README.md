@@ -1,34 +1,36 @@
 # Kshitij Pandey
 
-Physicist turned product and AI builder, based in Gurgaon, India. I use an analytical, evidence-first approach to build and evaluate AI products, and my project write-ups state what was measured and what was not.
+I build AI products and test how they behave in practice. I trained as a physicist and now work on growth and lifecycle at BookMyForex in Gurugram, India.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kshitij%20Pandey-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kshitij-pandey-30215314b/)
-[![Product portfolio](https://img.shields.io/badge/Product%20portfolio-NextLeap-24292f?style=flat-square)](https://nextleap.app/portfolio/kshitij-pandey)
+[Product portfolio](https://nextleap.app/portfolio/kshitij-pandey) · [LinkedIn](https://www.linkedin.com/in/kshitij-pandey-30215314b/)
 
-## Projects
+## Featured project · BookMyForex Assist
 
-<!-- PROJECTS:START -->
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/astrokshitij/astro-blackhole"><img src="assets/cards/astro-blackhole-card.svg" alt="astro-blackhole" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/astrokshitij/bookmyforex-assist-frontend"><img src="assets/cards/bookmyforex-assist-frontend-card.svg" alt="bookmyforex-assist-frontend" width="100%"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/astrokshitij/touchline-ai"><img src="assets/cards/touchline-ai-card.svg" alt="touchline-ai" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/astrokshitij/cat-v-s-dog-image-classification"><img src="assets/cards/cat-v-s-dog-image-classification-card.svg" alt="cat-v-s-dog-image-classification" width="100%"></a></td>
-  </tr>
-</table>
-<!-- PROJECTS:END -->
+**How can a support agent check the policy behind an AI-generated answer?** I built a prototype that drafts responses to forex questions and lets the agent open the source documents before using an answer.
 
-## Publication
+In an October 2026 evaluation, 11 of 12 predefined checks passed. The system retrieved 88.9% of expected sources against a 90% target. Response time was the larger gap, with a 95th percentile of 13.28 seconds against a 3.5-second target. Overall answer quality remains unmeasured.
 
-**High energy particle collisions in the vicinity of naked singularity**<br>
-K. Acharya, P. Bambhaniya, P. S. Joshi, **K. Pandey**, V. Patel<br>
-*Physics of the Dark Universe*, vol. 50, article 102101 (December 2025), Elsevier
+[Read the product case study](https://github.com/astrokshitij/bookmyforex-assist-frontend/blob/HEAD/docs/assist-case-study.md) · [Try the prototype](https://bookmyforex-assist-frontend-3ebk.vercel.app/) · [Explore the code](https://github.com/astrokshitij/bookmyforex-assist-frontend)
 
-[Journal](https://www.sciencedirect.com/science/article/abs/pii/S2212686425002948) · [DOI](https://doi.org/10.1016/j.dark.2025.102101) · [arXiv:2303.16590](https://arxiv.org/abs/2303.16590) · [INSPIRE](https://inspirehep.net/authors/2648174)
+## Selected work
 
-Peer-reviewed research in gravitation: we derived the centre-of-mass energy of particle collisions near a horizonless compact object (a naked singularity) and showed it can approach the Planck scale.
+### Axion · Personal AI assistant on WhatsApp
+
+Axion remembers requests across conversations and helps manage tasks and reminders. One engineering problem I worked on was keeping a reminder recoverable when a send is interrupted.
+
+[Read the functional specification](https://github.com/astrokshitij/axion/blob/HEAD/docs/axion-prd.md) · [Explore Axion](https://github.com/astrokshitij/axion)
+
+### TouchlineAI · Coach-reviewed sports highlights
+
+What happens when a model confuses jersey #4 with #14? In this simulated youth-sports prototype, a coach reviews each clip before a parent can receive it. Try correcting the player, then see what happens when consent is missing.
+
+[Try the simulated prototype](https://touchline-ai-kshitij.netlify.app/) · [Explore the case study](https://github.com/astrokshitij/touchline-ai)
+
+## Physics & science communication
+
+**Astro Kshitij** is where I explain physics and publish interactive work, including a black-hole renderer built with WebGL2. [Visit Astro Kshitij](https://astrokshitij.com) · [Explore the renderer code](https://github.com/astrokshitij/astro-blackhole)
+
+**Research in gravitation.** I co-authored *High energy particle collisions in the vicinity of naked singularity*, published in *Physics of the Dark Universe* (2025). We calculated how much energy particles could reach when colliding near a hypothetical horizonless compact object. [Read the paper](https://doi.org/10.1016/j.dark.2025.102101) · [Open preprint](https://arxiv.org/abs/2303.16590)
 
 <details>
 <summary>BibTeX</summary>
@@ -49,6 +51,4 @@ Peer-reviewed research in gravitation: we derived the centre-of-mass energy of p
 
 </details>
 
-## Skills
-
-Python · TensorFlow · Jupyter · TypeScript · Next.js · Tailwind CSS · RAG systems · WebGL2
+**Tools I use** · Python, TypeScript, Next.js, TensorFlow, Jupyter, Tailwind CSS and WebGL2.
