@@ -86,6 +86,13 @@ def card_svg(repo):
 
 
 def main():
+    text = README.read_text(encoding="utf-8")
+    start, end = "<!-- PROJECTS:START -->", "<!-- PROJECTS:END -->"
+    if start not in text or end not in text:
+        # The README is curated by hand and has no auto-generated projects block.
+        print("README has no PROJECTS markers; nothing to refresh.")
+        return
+
     repos = [
         r
         for r in api(f"/users/{USER}/repos?per_page=100&type=owner")
@@ -111,8 +118,6 @@ def main():
         rows.append(f"  <tr>{tds}\n  </tr>")
     table = "<table>\n" + "\n".join(rows) + "\n</table>"
 
-    text = README.read_text(encoding="utf-8")
-    start, end = "<!-- PROJECTS:START -->", "<!-- PROJECTS:END -->"
     head, rest = text.split(start, 1)
     _, tail = rest.split(end, 1)
     README.write_text(f"{head}{start}\n{table}\n{end}{tail}", encoding="utf-8")
